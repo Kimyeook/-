@@ -1,0 +1,6 @@
+{
+  "name": "샤니맘의 타자타자",
+  "description": "한글/영어 짧은 글, 긴 글 연습 및 한글/영어 산성비 단어 맞추기 게임 모드를 지원하는 타자 연습 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
